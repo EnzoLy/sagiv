@@ -1,0 +1,13 @@
+pluginManagement {
+	repositories {
+		maven { url 'https://repo.spring.io/milestone' }
+		maven { url 'https://repo.spring.io/snapshot' }
+		gradlePluginPortal()
+	}
+}
+rootProject.name = 'spring-graphql'
+
+include 'core'
+include 'api'
+include 'services'
+include 'services:market-service'

@@ -1,0 +1,37 @@
+plugins {
+	id 'java'
+	id 'idea'
+}
+
+group = 'me.enzol.spring-graphql'
+version = '0.0.1-SNAPSHOT'
+
+java {
+	toolchain {
+		languageVersion = JavaLanguageVersion.of(17)
+	}
+}
+
+idea {
+	project {
+		jdkName = '17'
+		languageLevel = '17'
+	}
+
+	module {
+		downloadJavadoc = true
+		downloadSources = true
+	}
+}
+
+allprojects {
+	group = 'org.contrum.apple'
+	version = '3.0-SNAPSHOT'
+
+	repositories {
+		mavenLocal()
+		mavenCentral()
+	}
+	// Apply the IDEA plugin to all projects
+	apply plugin: 'idea'
+}
